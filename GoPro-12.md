@@ -29,4 +29,5 @@ Những tính năng và tiện ích nổi bậc nhất của GoPro 12
 GoPro Hero 12 Black chắc chắn sẽ không làm mọi người thất vọng với nhiều tính năng nổi bậc mà ở các phiên bán trước không có. Sau đây là các tính năng sẽ đưa GoPro 12 lên một tầm cao mới.
 
 https://i0.wp.com/htcamera.htskys.com/wp-content/uploads/2023/08/gopro-hero-12-black-chinh-hang-htcamera-25.webp?resize=1400%2C788&ssl=1
+
 Xem thêm tại HTCamera: https://htcamera.htskys.com/camera-hanh-dong/gopro-hero-12-black/
